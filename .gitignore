@@ -1,0 +1,66 @@
+# ------------------------------------------------------------
+# Proyecto SD-LoRA (HPC/Drago) - elementos no esenciales
+# ------------------------------------------------------------
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Entornos virtuales y locales
+.venv/
+venv/
+ENV/
+env/venvs/
+
+# Mantener archivo de dependencias
+!env/
+!env/sd_requirements.txt
+
+# Cache local del proyecto (incluye HF cache en este repo)
+.cache/
+
+# Backups locales
+backups_py/
+
+# Contenedores pesados
+containers/*.sif
+containers/*.img
+
+# Datos (raw/processed/manifests generados localmente)
+data/raw/
+data/processed/
+data/manifests/
+
+# Salidas de ejecucion y entrenamiento
+runs/logs/
+runs/outputs/
+
+# Logs genericos de Slurm y consola
+*.out
+*.err
+*.log
+
+# Artefactos de modelos/checkpoints
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Metadatos de git y empaquetado local
+*.egg-info/
+build/
+dist/
